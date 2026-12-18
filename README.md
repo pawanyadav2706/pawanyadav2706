@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&height=70&lines=Hi+%F0%9F%91%8B%2C+I'm+Pawan+Kumar;Founder+%26+CEO+of+Resume+Pros;Full+Stack+Developer" alt="Pawan Kumar" />
 
-**B.Tech CSE (5th Semester) | Full Stack Developer | Founder & CEO, [Resume Pros](https://resumepros.in)**
+**B.Tech CSE | Full Stack Developer | Founder & CEO, [Resume Pros](https://resumepros.in)**
 
 [![Website](https://img.shields.io/badge/Website-resumepros.in-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://resumepros.in)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pawanyadav12582@gmail.com)
